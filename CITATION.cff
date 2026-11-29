@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AgriClimateAI: a climate-smart agriculture advisory platform"
+type: software
+authors:
+  - family-names: Dorji
+    given-names: Sangay
+    orcid: "https://orcid.org/0000-0002-8244-6828"
+repository-code: "https://github.com/sdorjibtn/AgriClimateAI"
+keywords:
+  - climate-smart agriculture
+  - crop suitability
+  - climate risk
+  - decision support
+  - FastAPI
+  - Python
